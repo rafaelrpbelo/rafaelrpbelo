@@ -20,9 +20,9 @@ Fullstack engineer at **TELUS**, based in **Canada**. I've been building softwar
 
 ## Tech I work with
 
-**Languages & Frameworks:** Ruby · Ruby on Rails · Elixir · JavaScript · React · Vue.js  
+**Languages & Frameworks:** Ruby · Rails · Elixir · Phoenix · JavaScript · React · Vue.js  
 **Databases:** PostgreSQL · MySQL · MongoDB  
-**Testing:** RSpec · TDD  
+**Testing:** RSpec · TDD · Cypress · E2E 
 **Architecture:** REST APIs · Microservices · Distributed Systems
 
 ---
